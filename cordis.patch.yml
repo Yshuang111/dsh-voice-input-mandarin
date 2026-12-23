@@ -1,0 +1,8 @@
+# Preset Mandarin for the official speech-to-text service. The override
+# replaces this row's config, so keep the official defaults for auto selection.
+- id: speech-to-text
+  name: "@deepseek-ai/dsh-experimental-speech-to-text"
+  config:
+    defaultProvider: auto
+    autoOrder: [deepseek-asr, sensevoice-local]
+    language: zh
