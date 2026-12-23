@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Mandarin voice input",
+    "description": "Presets Mandarin as the language hint for the local SenseVoice recognizer in DSH's official voice input, making it quicker to dictate and edit DeepSeek instructions. DeepSeek cloud recognition detects the language automatically. Click the microphone in the composer toolbar to record, then click the square Stop button in the recording bar that appears; the transcript is inserted into the draft and is not sent automatically. Click the cross or press Escape to cancel. Open Voice input on the Plugins page to configure the recognizer, language, and local model. Cloud recognition sends audio to DeepSeek using your signed-in account or API key; the local model must be downloaded separately. Enable the official Voice input plugin as well."
+  }
+}
