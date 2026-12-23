@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mandarin-mic-body" x1="12" y1="6" x2="25" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#42B7B0"/>
+      <stop offset="1" stop-color="#3276C7"/>
+    </linearGradient>
+  </defs>
+  <rect x="12.5" y="5" width="11" height="18" rx="5.5" fill="url(#mandarin-mic-body)"/>
+  <path d="M8.5 17.25C8.5 22.22 12.53 26.25 17.5 26.25H18.5C23.47 26.25 27.5 22.22 27.5 17.25" stroke="#3276C7" stroke-width="2.25" stroke-linecap="round"/>
+  <path d="M18 26.5V31" stroke="#3276C7" stroke-width="2.25" stroke-linecap="round"/>
+  <path d="M14 31H22" stroke="#42B7B0" stroke-width="2.25" stroke-linecap="round"/>
+  <path d="M16.25 12H19.75M16.25 15.5H19.75M16.25 19H18.25" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
