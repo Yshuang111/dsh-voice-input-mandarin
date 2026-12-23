@@ -1,2 +1,27 @@
-# dsh-voice-input-mandarin
-Mandarin voice-input configuration companion for the official DeepSeek Harness voice input plugin.
+# 普通话语音输入
+
+这是 DeepSeek Harness 官方“语音输入”插件的普通话配置包。它把语音识别服务的语言预设为 `zh`：这是本地 SenseVoice 的识别语言提示；DeepSeek 云端识别不接受语言提示，会自动判断语言。识别器、录音界面和麦克风权限仍由 DSH 自带的官方 `@deepseek-ai/dsh-experimental-voice-input-bundle` 提供。
+
+## 使用
+
+1. 在 **插件** 页面确认官方 **语音输入** 和本配置包都已启用。本配置包在当前的 `desktop` 配置中已经同时安装并启用。
+2. 在输入框工具条、模型选择器与发送按钮之间找到麦克风图标。
+3. 点击麦克风并允许应用使用麦克风，用普通话说话。录音时麦克风位置会出现录音条：点击方形停止按钮完成转写（按钮只有图标，读屏名称为“停止并识别”），结果会插入当前草稿，不会自动发送。点击叉号或按 `Esc` 会取消本次录音并丢弃内容，而不是识别。
+4. 检查识别文字后，按需要编辑或直接发送。识别期间若草稿发生变化，结果会保留供你选择插入或丢弃。
+
+## 识别方式与隐私
+
+- 默认识别方式为 **自动**。已登录 DeepSeek 账号或配置了 DeepSeek API Key 时使用 DeepSeek 云端识别，录音会发送到 DeepSeek；云端识别按音频时长计费。
+- 未配置云端凭据或云端不可用时可使用本机 SenseVoice；首次使用需在官方语音输入插件的设置中下载并准备模型，下载量较大。本配置包不会自动下载模型，也不保存凭据。
+- 停用官方语音输入插件会同时移除语音服务、麦克风控件并取消当前任务；本配置包本身只保存语言预设。
+
+识别器、识别语言和本地模型可在 **插件** 页面点开官方 **语音输入** 后查看或更改；本配置包自己的页面只说明配置，没有这些设置项。
+
+## 依赖
+
+- DeepSeek Harness `0.3.0-rc.5`（`engines.dsh` 为 `^0.3.0-rc.5`）
+- 官方 `@deepseek-ai/dsh-experimental-voice-input-bundle`
+
+## 说明
+
+本包只有一个空的 Host 入口和一层 Loader 配置覆盖，不添加模型工具，也不向模型发送任何额外内容。
